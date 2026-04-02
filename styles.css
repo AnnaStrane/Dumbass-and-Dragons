@@ -1,0 +1,32 @@
+* {
+    background-color: #3d5c5c;
+    color: white;
+    text-align: center;
+}
+body {
+    font-family: "Roboto Mono", sans-serif;
+}
+table {
+    width: 80%;
+    margin: 1em auto;
+    border-collapse: collapse;
+    padding: 1em;
+}
+td, th {
+    border: 1px solid white;
+    text-align: left;
+    padding: .5em;
+}
+
+button {
+    display: block;
+    background-color: lightgray;
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    color: black;
+    margin: 0 auto;
+}
+h1 {
+    font-family: "Sixtyfour Convergence", sans-serif;
+}
